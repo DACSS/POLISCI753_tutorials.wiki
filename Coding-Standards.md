@@ -1,5 +1,3 @@
-# Coding Standards
-
 We are working to make the code conform to both the [Tidyverse style guide](https://style.tidyverse.org), and [Google's R style guide](https://google.github.io/styleguide/Rguide.html). The latter extends the former with a few additions:
 
 - don't use `attach`
